@@ -22,3 +22,7 @@ If music can be defined in plain-text, then the time required to download a musi
 
 # How?
 The idea so far: MIDI for musical events + synthesizers for instruments + a file dictating when those events occur, on which instruments.
+
+First: Define a schema for how music should be represented.
+Second: Write a parser that converts MDL (Music Definition Language) programs into an abstract representation of a song.
+Third: Write programs that take that abstract representation, and feed it through software to play back a song.
