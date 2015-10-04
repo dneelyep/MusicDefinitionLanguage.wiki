@@ -19,6 +19,7 @@ If music can be defined in plain-text, then the time required to download a musi
 	* Adjustable tempo.
 	* Adjustable pitch.
 	* Add/remove instruments as you please.
+* The ability to gain meta-data about any song in MDL. How many bars are in the song? How many instruments? What notes are used?
 
 # How?
 The idea so far: MIDI for musical events + synthesizers for instruments + a file dictating when those events occur, on which instruments.
