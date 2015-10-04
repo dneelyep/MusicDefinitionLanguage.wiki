@@ -15,6 +15,10 @@ If music can be defined in plain-text, then the time required to download a musi
 * Smaller audio files. This has several benefits:
 ** Decreased network bandwidth required to download audio and video.
 ** Decreased storage requirements for music on computers.
+* Massive flexibility in playback.
+** Adjustable tempo.
+** Adjustable pitch.
+** Add/remove instruments as you please.
 
 # How?
 The idea so far: MIDI for musical events + synthesizers for instruments + a file dictating when those events occur, on which instruments.
