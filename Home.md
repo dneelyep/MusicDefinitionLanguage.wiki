@@ -1,0 +1,20 @@
+Welcome to the MusicDefinitionLanguage wiki!
+
+# What?
+Music Definition Language is a half-baked idea for a language that defines how to re-create music, in plain text.
+
+# Why?
+## Musicians
+Musicians would benefit greatly from having tools similar to programmers. These abilities would be extremely useful:
+* Diff versions of songs for changes.
+* Search the plain-text structure of songs for information.
+* Analyze the plain-text version of songs for research.
+
+## Audiences
+If music can be defined in plain-text, then the time required to download a music file depends on the size of the plain-text file. The author assumes that this will be smaller than the size of current music files.
+* Smaller audio files. This has several benefits:
+** Decreased network bandwidth required to download audio and video.
+** Decreased storage requirements for music on computers.
+
+# How?
+The idea so far: MIDI for musical events + synthesizers for instruments + a file dictating when those events occur, on which instruments.
